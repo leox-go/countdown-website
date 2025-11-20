@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Countdown Master — Home</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>Countdown Master</h1>
+    <p class="subtitle">Never miss an important moment — by Godwin</p>
+    <nav class="main-nav">
+      <a href="index.html" class="active">Home</a>
+      <a href="create.html">Create Event</a>
+      <a href="countdown.html">Countdown</a>
+      <a href="history.html">History</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main class="hero">
+    <div class="hero-card">
+      <h2>Keep your life on time</h2>
+      <p>Create countdowns for birthdays, exams, events and more — get sound alerts and notifications when they start.</p>
+      <div class="hero-actions">
+        <a class="btn" href="create.html">Create Event</a>
+        <a class="btn outline" href="countdown.html">View Countdown</a>
+      </div>
+    </div>
+    <div class="signature">Countdown Master — by Godwin</div>
+  </main>
+
+  <script>
+    // Register service worker on the home page too, so notifications work consistently
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('service-worker.js').catch(() => {/* ignore */});
+    }
+  </script>
+</body>
+</html>
+

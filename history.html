@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>History — Countdown Master</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>Countdown History</h1>
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="create.html">Create Event</a>
+      <a href="countdown.html">Countdown</a>
+      <a href="history.html" class="active">History</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <div class="history-controls">
+        <button id="clearAll" class="btn outline">Clear All</button>
+      </div>
+
+      <ul id="historyList" class="history-list">
+        <!-- populated by script.js -->
+      </ul>
+
+      <p class="hint">Saved locally on this device. You can delete items individually or clear all.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

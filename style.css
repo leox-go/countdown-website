@@ -1,0 +1,145 @@
+/* Reset + base */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --bg1: #4f46e5;
+  --bg2: #9333ea;
+  --accent: #ffd700;
+  --glass: rgba(255,255,255,0.12);
+  --muted: rgba(255,255,255,0.85);
+  --danger: #ff4b4b;
+}
+
+body {
+  font-family: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(135deg, var(--bg1), var(--bg2));
+  color: white;
+  -webkit-font-smoothing:antialiased;
+}
+
+.site-header {
+  text-align: center;
+  padding: 1.25rem 1rem;
+}
+
+.site-header h1 {
+  font-size: 1.6rem;
+  color: #fff;
+  letter-spacing: 0.6px;
+}
+
+.subtitle {
+  color: rgba(255,255,255,0.85);
+  margin-top: 6px;
+  font-size: 0.95rem;
+}
+
+/* navigation */
+.main-nav {
+  margin-top: 10px;
+}
+.main-nav a {
+  color: rgba(255,255,255,0.92);
+  text-decoration: none;
+  margin: 0 10px;
+  padding: 6px 8px;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: background 180ms, color 180ms, transform 120ms;
+}
+.main-nav a:hover { background: rgba(255,255,255,0.06); transform: translateY(-2px); }
+.main-nav .active { color: var(--accent); }
+
+/* layout */
+.hero {
+  flex: 1 0 auto;
+  display: grid;
+  place-items: center;
+  padding: 2.5rem 1rem;
+}
+.hero-card {
+  max-width: 820px;
+  width: 100%;
+  background: linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.02));
+  border-radius: 16px;
+  padding: 2rem;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+  border: 1px solid rgba(255,255,255,0.04);
+}
+.hero-card h2 { font-size: 1.5rem; margin-bottom: 0.5rem; color: white; }
+.hero-card p { color: rgba(255,255,255,0.9); margin-bottom: 1rem; }
+
+/* cards and containers */
+.container { max-width: 720px; margin: 2rem auto; padding: 0 1rem; }
+.card {
+  background: var(--glass);
+  border-radius: 14px;
+  padding: 1.6rem;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.25);
+  text-align: center;
+}
+
+/* inputs & buttons */
+input[type="text"], input[type="datetime-local"] {
+  width: 100%;
+  padding: 12px 14px;
+  margin: 10px 0;
+  border-radius: 10px;
+  border: none;
+  background: rgba(255,255,255,0.9);
+  font-size: 1rem;
+}
+.row { display:flex; gap:10px; justify-content:center; margin-top:10px; flex-wrap:wrap; }
+.btn {
+  background: #fff;
+  color: var(--bg1);
+  border-radius: 10px;
+  padding: 10px 18px;
+  border: none;
+  font-weight:700;
+  cursor:pointer;
+  text-decoration:none;
+}
+.btn.outline { background: transparent; color: #fff; border: 1px solid rgba(255,255,255,0.14); }
+.btn.danger { background: var(--danger); color: #fff; }
+.btn:active { transform: translateY(1px); }
+
+/* countdown display */
+.countdown { display:flex; gap:12px; justify-content:center; margin-top:18px; align-items:center; flex-wrap:wrap; }
+.time-box { background: rgba(0,0,0,0.25); padding:14px 18px; border-radius:12px; min-width:90px; }
+.time-box span { display:block; font-size:1.6rem; font-weight:800; color: #fff; }
+.time-box small { display:block; font-size:0.8rem; color: rgba(255,255,255,0.85); margin-top:6px; }
+
+/* message & hint */
+.message { margin-top:14px; font-weight:700; color: #ffde59; }
+.hint { margin-top:10px; font-size:0.9rem; color: rgba(255,255,255,0.85); }
+
+/* history list */
+.history-list { list-style:none; padding:0; margin-top:12px; display:flex; flex-direction:column; gap:10px; align-items:center; }
+.history-item {
+  width:100%;
+  max-width:640px;
+  background: rgba(255,255,255,0.06);
+  padding:12px;
+  border-radius:10px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+}
+.history-meta { text-align:left; }
+.history-meta b { display:block; font-size:1rem; color:#fff; }
+.history-meta small { display:block; color: rgba(255,255,255,0.8); margin-top:6px; }
+.history-actions { display:flex; gap:8px; }
+
+/* about card */
+.about-card p { color: rgba(255,255,255,0.95); }
+
+/* responsive */
+@media (max-width:720px){
+  .hero-card { padding: 1.2rem; }
+  .time-box { min-width:70px; padding:10px 12px; }
+}

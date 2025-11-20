@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Countdown — Countdown Master</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>Your Countdown</h1>
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="create.html">Create Event</a>
+      <a href="countdown.html" class="active">Countdown</a>
+      <a href="history.html">History</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2 id="eventTitle">No event selected</h2>
+
+      <div id="countdown" class="countdown">
+        <div class="time-box"><span id="days">00</span><small>Days</small></div>
+        <div class="time-box"><span id="hours">00</span><small>Hours</small></div>
+        <div class="time-box"><span id="minutes">00</span><small>Minutes</small></div>
+        <div class="time-box"><span id="seconds">00</span><small>Seconds</small></div>
+      </div>
+
+      <div id="message" class="message"></div>
+
+      <div class="row">
+        <button id="startFromSaved" class="btn">Start Saved Event</button>
+        <button id="resetBtn" class="btn outline">Reset</button>
+        <button id="stopSoundBtn" class="btn danger" style="display:none;">Stop Sound</button>
+      </div>
+
+      <p class="hint">Tip: Create an event in <a href="create.html">Create Event</a> first.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

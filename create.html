@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Create Event — Countdown Master</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>Create Event</h1>
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="create.html" class="active">Create Event</a>
+      <a href="countdown.html">Countdown</a>
+      <a href="history.html">History</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Set your event</h2>
+      <form id="createForm">
+        <input id="eventName" type="text" placeholder="Event name (e.g. Birthday)" required />
+        <input id="eventDate" type="datetime-local" required />
+        <div class="row">
+          <button type="submit" class="btn">Save & Start</button>
+          <button type="button" id="saveOnlyBtn" class="btn outline">Save Only</button>
+        </div>
+      </form>
+      <p class="hint">Saved events appear in <a href="history.html">History</a> and the most recently saved event will be used in Countdown.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
